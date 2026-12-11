@@ -1,1 +1,13 @@
-.venv/ data/ mlruns/ mlflow.db artifacts/ *.joblib .env __pycache__/ .ipynb_checkpoints/ *.egg-info/ prediction_output/ final_model/ logs/
+.venv/
+data/ 
+mlruns/
+mlflow.db 
+artifacts/ 
+*.joblib 
+.env 
+__pycache__/ 
+.ipynb_checkpoints/ 
+*.egg-info/ 
+prediction_output/ 
+final_model/ 
+logs/
