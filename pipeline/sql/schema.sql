@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS transactions ( tx_id BIGSERIAL PRIMARY KEY, step INT, type TEXT, amount NUMERIC(14,2), name_orig TEXT, old_balance_orig NUMERIC(14,2), new_balance_orig NUMERIC(14,2), name_dest TEXT, old_balance_dest NUMERIC(14,2), new_balance_dest NUMERIC(14,2), is_fraud SMALLINT, is_flagged_fraud SMALLINT );
